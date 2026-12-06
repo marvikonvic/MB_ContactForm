@@ -39,7 +39,7 @@ MB Contact Form omogućava prilagođavanje kontakt forme kroz Magento administra
 ## Kompatibilnost
 
 - **PHP:** 8.1.x–8.6.x prema zahtevima modula. Magento 2.4.9 cilja PHP 8.5; PHP 8.6 je proveren za modul u izdvojenom okruženju i nije zvanično podržana Magento 2.4.9 kombinacija. [Matrica kompatibilnosti i bezbednosne zakrpe](docs/magento-php-compatibility.md).
-- **Magento:** proverene su originalne klase Magento 2.4.4–2.4.9, uključujući zakrpljeni 2.4.9. To su izdvojene provere; prethodno potvrđeno staging okruženje navedeno je ispod. [Obuhvat i ograničenja](docs/magento-php-compatibility.md).
+- **Magento:** proverene su originalne klase Magento 2.4.4–2.4.9, uključujući zakrpljeni 2.4.9. To su izdvojene provere; potvrđena staging okruženja navedena su ispod. [Obuhvat i ograničenja](docs/magento-php-compatibility.md).
 - **Teme:** podrška za Hyvä, Luma i Breeze Evolution. Staging provera na Hyvä okruženju navedena je ispod; na Breeze Evolution temi potvrđeni su slanje kontakt forme i uspešna isporuka mejla.
 
 ### Magento / PHP matrica za `main`
@@ -53,11 +53,11 @@ PHP kolona prikazuje kombinacije iz [Adobe sistemskih zahteva](https://experienc
 | 2.4.6 | 8.1.x, 8.2.x | Originalne 2.4.6 klase + PHP 8.1.34 i 8.2.33: po 67 testova / 198 provera |
 | 2.4.7 | 8.2.x, 8.3.x | Staging: 2.4.7-p3 + PHP 8.3.33; izolovano: 2.4.7-p8 + PHP 8.2.33 |
 | 2.4.8, uključujući 2.4.8-p5 | 8.3.x, 8.4.x | Originalne 2.4.8-p5 klase + PHP 8.4.27: 67 testova / 333 provere |
-| 2.4.9 | Nema zvanično podržane kombinacije sa trenutnim `main` | Adobe navodi PHP 8.5, koji trenutni Composer zahtev na `main` ne dopušta |
+| 2.4.9 | 8.5.x | Staging: 2.4.9 + PHP 8.5.4 |
 
 **Magento 2.4.8-p5 + PHP 8.3.36:** kombinacija odgovara Magento i modulskim PHP zahtevima. Tačna kombinacija nije zasebno testirana na kompletnoj prodavnici; pre produkcije proveriti instalaciju/DI, kontakt formu, CAPTCHA i prijem mejla na stagingu. Verzija PHP-FPM-a koju koristi sajt mora odgovarati izabranoj kombinaciji; CLI rezultat sam to ne potvrđuje.
 
-Izolovani testovi koriste originalne Magento klase, bez pune instalacije, baze ili stvarne SMTP/CAPTCHA isporuke. Produkcioni PHP kod u tim proverama jednak je kodu na `main`; prošireni PHP zahtevi i CI infrastruktura nalaze se u [razvojnoj grani / PR #3](https://github.com/marvikonvic/MB_ContactForm/pull/3). Podrška za PHP 8.5/8.6 sa te grane još nije deo `main`.
+Izolovani testovi koriste originalne Magento klase, bez pune instalacije, baze ili stvarne SMTP/CAPTCHA isporuke. Produkcioni PHP kod u tim proverama jednak je kodu na `main`.
 
 ### Testirano na staging okruženju
 
@@ -68,6 +68,8 @@ Izolovani testovi koriste originalne Magento klase, bez pune instalacije, baze i
 | Magento | 2.4.7-p3 |
 | Hyvä Theme Module | 1.5.5 |
 | Breeze Evolution | Tačna verzija nije potvrđena; Composer opseg: `^3.1` |
+
+Dodatno staging okruženje testirano je na Magento **2.4.9** sa PHP **8.5.4**.
 
 ### Izveštaji o testiranju
 
@@ -410,7 +412,7 @@ MB Contact Form lets you customize the contact form through Magento Admin withou
 ## Compatibility
 
 - **PHP:** 8.1.x–8.6.x in the module manifests. Magento 2.4.9 targets PHP 8.5; PHP 8.6 is an isolated module compatibility check, not an officially supported Magento 2.4.9 combination. [Compatibility matrix and security patches](docs/magento-php-compatibility.md).
-- **Magento:** isolated checks use original Magento 2.4.4–2.4.9 classes, including patched 2.4.9. The previously verified staging environment remains documented below. [Scope and limitations](docs/magento-php-compatibility.md).
+- **Magento:** isolated checks use original Magento 2.4.4–2.4.9 classes, including patched 2.4.9. The verified staging environments are documented below. [Scope and limitations](docs/magento-php-compatibility.md).
 - **Themes:** Hyvä, Luma, and Breeze Evolution support. Hyvä staging verification is documented below; contact form submission and successful email delivery have also been confirmed on Breeze Evolution.
 
 ### Magento / PHP matrix for `main`
@@ -424,11 +426,11 @@ The PHP column lists combinations from [Adobe system requirements](https://exper
 | 2.4.6 | 8.1.x, 8.2.x | Original 2.4.6 classes + PHP 8.1.34 and 8.2.33: 67 tests / 198 assertions each |
 | 2.4.7 | 8.2.x, 8.3.x | Staging: 2.4.7-p3 + PHP 8.3.33; isolated: 2.4.7-p8 + PHP 8.2.33 |
 | 2.4.8, including 2.4.8-p5 | 8.3.x, 8.4.x | Original 2.4.8-p5 classes + PHP 8.4.27: 67 tests / 333 assertions |
-| 2.4.9 | No officially supported combination with current `main` | Adobe lists PHP 8.5, which the current `main` Composer constraint excludes |
+| 2.4.9 | 8.5.x | Staging: 2.4.9 + PHP 8.5.4 |
 
 **Magento 2.4.8-p5 + PHP 8.3.36:** this combination meets Magento and module PHP requirements. The exact combination has not been tested separately in a complete store; verify installation/DI, form submission, CAPTCHA and email delivery on staging before production. The website's PHP-FPM version must match the selected combination; CLI output alone does not establish that.
 
-Isolated tests use original Magento classes without a full installation, database or real SMTP/CAPTCHA delivery. The production PHP code in those checks matches `main`; expanded PHP requirements and CI tooling are in the [development branch / PR #3](https://github.com/marvikonvic/MB_ContactForm/pull/3). That branch's PHP 8.5/8.6 support is not yet part of `main`.
+Isolated tests use original Magento classes without a full installation, database or real SMTP/CAPTCHA delivery. The production PHP code in those checks matches `main`.
 
 ### Tested staging environment
 
@@ -439,6 +441,8 @@ Isolated tests use original Magento classes without a full installation, databas
 | Magento | 2.4.7-p3 |
 | Hyvä Theme Module | 1.5.5 |
 | Breeze Evolution | Exact version not confirmed; Composer constraint: `^3.1` |
+
+An additional staging environment was tested on Magento **2.4.9** with PHP **8.5.4**.
 
 ### Test reports
 
