@@ -1,7 +1,7 @@
 > Store Information enhancement: optional native Magento store details beside the form.
 > See [configuration and validation notes](docs/store-information.md).
 
-# MB Contact Form 1.2.5 — development branch
+# MB Contact Form 1.2.5
 
 [![Version](https://img.shields.io/badge/version-1.2.5--dev-0A66C2.svg)](https://github.com/marvikonvic/MB_ContactForm/tree/feature/magento249-php85-86)
 [![Magento](https://img.shields.io/badge/Magento-2.4.7--p3%20tested-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/MB_ContactForm)
