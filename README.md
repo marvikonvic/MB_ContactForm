@@ -1,7 +1,7 @@
 # MB Contact Form
 
 [![Latest release](https://img.shields.io/badge/release-1.2.4-0A66C2.svg)](https://github.com/marvikonvic/MB_ContactForm/releases/tag/v1.2.4)
-[![Magento](https://img.shields.io/badge/Magento-2.4.7--p3%20tested-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/MB_ContactForm)
+[![Magento](https://img.shields.io/badge/Magento-2.4.9%20tested-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/MB_ContactForm)
 [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6F42C1.svg)](LICENSE.md)
 
@@ -103,15 +103,15 @@ Isolated tests use original Magento classes without a full installation, databas
 
 #### Tested staging environment
 
-| Component | Version |
-| --- | --- |
-| MB Contact Form | 1.2.4 |
-| PHP | 8.3.33 |
-| Magento | 2.4.7-p3 |
-| Hyvä Theme Module | 1.5.5 |
-| Breeze Evolution | Exact version not confirmed; Composer constraint: `^3.1` |
+| Component | Magento 2.4.9 staging | Magento 2.4.7-p3 staging |
+| --- | --- | --- |
+| Magento | 2.4.9 | 2.4.7-p3 |
+| PHP | 8.5.4 | 8.3.33 |
+| MB Contact Form | — | 1.2.4 |
+| Hyvä Theme Module | — | 1.5.5 |
+| Breeze Evolution | — | Exact version not confirmed; Composer constraint: `^3.1` |
 
-An additional staging environment was tested on Magento **2.4.9** with PHP **8.5.4**.
+A dash indicates an unrecorded version for that environment.
 
 #### Test reports
 
