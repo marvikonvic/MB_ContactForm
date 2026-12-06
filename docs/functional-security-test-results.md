@@ -20,7 +20,7 @@
 - **Full Page Cache:** slanje forme sa potvrđenim cache `HIT` u odvojenoj Edge InPrivate sesiji uspelo je bez session/form key greške, a email je stigao.
 - **Privatnost success stranice:** otvaranje success URL-a u novoj InPrivate sesiji prikazuje prazno newsletter email polje, bez emaila prethodne sesije.
 
-[Povratak na glavni README](../README.md#srpski).
+[Povratak na glavni README](../README.sr.md).
 
 ## English
 
@@ -40,4 +40,4 @@
 - **Full Page Cache:** submission with a confirmed cache `HIT` in a separate Edge InPrivate session succeeded without a session/form key error, and email arrived.
 - **Success-page privacy:** opening the success URL in a new InPrivate session shows an empty newsletter email field without the previous session's email.
 
-[Back to the main README](../README.md#english).
+[Back to the main README](../README.md).
