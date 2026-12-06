@@ -66,7 +66,7 @@ Izolovani testovi koriste originalne Magento klase, bez pune instalacije, baze i
 | MB Contact Form | 1.2.4 |
 | PHP | 8.3.33 |
 | Magento | 2.4.7-p3 |
-| Hyvä Theme Module | 1.5.2 |
+| Hyvä Theme Module | 1.5.5 |
 | Breeze Evolution | Tačna verzija nije potvrđena; Composer opseg: `^3.1` |
 
 ### Izveštaji o testiranju
@@ -437,7 +437,7 @@ Isolated tests use original Magento classes without a full installation, databas
 | MB Contact Form | 1.2.4 |
 | PHP | 8.3.33 |
 | Magento | 2.4.7-p3 |
-| Hyvä Theme Module | 1.5.2 |
+| Hyvä Theme Module | 1.5.5 |
 | Breeze Evolution | Exact version not confirmed; Composer constraint: `^3.1` |
 
 ### Test reports
