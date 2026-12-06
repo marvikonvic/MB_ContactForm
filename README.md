@@ -107,11 +107,9 @@ Isolated tests use original Magento classes without a full installation, databas
 | --- | --- | --- |
 | Magento | 2.4.9 | 2.4.7-p3 |
 | PHP | 8.5.4 | 8.3.33 |
-| MB Contact Form | — | 1.2.4 |
-| Hyvä Theme Module | — | 1.5.5 |
-| Breeze Evolution | — | Exact version not confirmed; Composer constraint: `^3.1` |
-
-A dash indicates an unrecorded version for that environment.
+| MB Contact Form | 1.2.4 | 1.2.4 |
+| Hyvä Theme Module | 1.5.5 | 1.5.5 |
+| Breeze Evolution | Exact version not confirmed; Composer constraint: `^3.1` | Exact version not confirmed; Composer constraint: `^3.1` |
 
 #### Test reports
 
