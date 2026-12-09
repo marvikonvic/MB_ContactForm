@@ -258,7 +258,9 @@ Available since version `1.2.3`.
 
 ### Demo
 
-[Try the contact form](https://stagento.com/kontakt) — Currently frontend only.
+[Open the Stagento demo Admin](https://demo.stagento.com/admin_hooi9oz/)
+
+[Try the contact form](https://stagento.com/kontakt)
 
 ### Screenshots
 

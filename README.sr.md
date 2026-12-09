@@ -258,7 +258,9 @@ Dostupno od verzije `1.2.3`.
 
 ### Demo
 
-[Isprobajte kontakt formu](https://stagento.com/kontakt) — Trenutno samo Frontend.
+[Otvorite Stagento demo Admin](https://demo.stagento.com/admin_hooi9oz/)
+
+[Isprobajte kontakt formu](https://stagento.com/kontakt)
 
 ### Snimci ekrana
 
