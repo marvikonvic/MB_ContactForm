@@ -1,5 +1,7 @@
 # MB Contact Form
 
+![MB Contact Form - Podesite kontakt formu iz Magento 2 Admina](docs/images/contact-form-banner-sr.png)
+
 [![Latest release](https://img.shields.io/badge/release-1.2.4-0A66C2.svg)](https://github.com/marvikonvic/MB_ContactForm/releases/tag/v1.2.4)
 [![Magento](https://img.shields.io/badge/Magento-2.4.9%20tested-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/MB_ContactForm)
 [![PHP](https://img.shields.io/badge/PHP-8.1--8.6-777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
